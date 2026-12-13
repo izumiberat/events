@@ -64,6 +64,7 @@
     "pricing.p2.i2": "The counter in your club or association’s colours",
     "pricing.p2.i3": "Support throughout the season",
     "pricing.p2.unit": "for 12 months",
+    "pricing.vat": "Net prices: VAT not applicable (French tax code, art. 293 B).",
     "pricing.foot": "Need a website to present your event? See <a href=\"https://web.izutech.fr/\">my websites</a>.",
 
     "faq.title": "Questions",
