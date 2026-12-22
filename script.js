@@ -14,13 +14,13 @@
 
     "hero.kicker": "For clubs, associations, schools and companies that run events.",
     "hero.title": "Follow your sign-ups live.",
-    "hero.lead": "You keep your Google Form. I connect it to a sign-up counter that updates itself on your website, and to a dashboard for the organisers. No more opening the spreadsheet to see where you stand, and more time to enjoy the event you’re organising.",
+    "hero.lead": "You keep your Google Form. I connect it to a counter that updates itself on your website, so people can see the event taking shape. Your team also gets a dashboard, with no need to open the spreadsheet to see where you stand.",
     "hero.cta": "Get a free quote",
     "hero.secondary": "See a real example",
     "hero.note": "€90 per event. Set up in 2 working days.",
 
     "counter.aria": "Example counter",
-    "counter.tag": "Example",
+    "counter.tag": "Sample display",
     "counter.event": "End-of-season party",
     "counter.unit": "signed up",
     "counter.barAria": "127 of 200, 64%",
@@ -38,9 +38,9 @@
 
     "what.title": "What you get",
     "what.w1.t": "A public counter",
-    "what.w1.d": "On your website, it shows the number of sign-ups and, if you like, progress towards your goal. People can see the event taking shape.",
+    "what.w1.d": "On your website, it shows the number of sign-ups and, if you like, progress towards your goal.",
     "what.w2.t": "A dashboard for the organisers",
-    "what.w2.d": "Totals by category: adults and children, age groups, teams, meals, depending on what your form asks. It’s reached through a link you share only with your team, and Google doesn’t list it.",
+    "what.w2.d": "Totals by category: adults and children, age groups, teams, meals, depending on what your form asks. It opens through a link to share only with your team, and doesn’t appear in Google searches.",
     "what.w3.t": "Your data stays with you",
     "what.w3.d": "Responses stay in your Google Form, in your account. The counter and dashboard show totals only, never names.",
 
@@ -59,28 +59,32 @@
     "pricing.p1.i5": "Support until the event is over",
     "pricing.p1.unit": "per event",
     "pricing.p2.t": "Season",
-    "pricing.p2.d": "For clubs and associations that run several events a year.",
+    "pricing.p2.d": "For clubs and associations that run several events a year. With 6 events, that works out at about €48 each.",
     "pricing.p2.i1": "Up to 6 events over 12 months",
     "pricing.p2.i2": "The counter in your club or association’s colours",
     "pricing.p2.i3": "Support throughout the season",
     "pricing.p2.unit": "for 12 months",
-    "pricing.vat": "Net prices: VAT not applicable (French tax code, art. 293 B).",
+    "pricing.vat": "The prices shown are what you pay: VAT not applicable (French tax code, art. 293 B).",
     "pricing.foot": "Need a website to present your event? See <a href=\"https://web.izutech.fr/\">my websites</a>.",
 
     "faq.title": "Questions",
+    "faq.q0": "Google Forms already has a summary of responses. What does this change?",
+    "faq.a0": "That summary is handy for you, but it isn’t made to be shown on your website. The counter shows everyone one simple number, and the dashboard gives your team the totals they need to prepare. If Google’s summary is enough for you, keep it: it’s free.",
+    "faq.q5": "What about information on children?",
+    "faq.a5": "Ask only for what you really need: an age group is often enough, without a date of birth. Responses stay in your Google account, and you are responsible for them. We can read through the form together before you share it.",
     "faq.q1": "Do I need to change my form?",
     "faq.a1": "No. You keep your Google Form as it is. Participants see no difference.",
     "faq.q2": "What if I don’t have a website?",
     "faq.a2": "I provide a simple page with the counter and the sign-up link, to share on social media or by message.",
     "faq.q3": "Who can see the dashboard?",
-    "faq.a3": "The people you give the link to. Google doesn’t list it, and it only shows totals. If you need to see names, we add protected access.",
+    "faq.a3": "Anyone who has the link, so share it only with your team. It doesn’t appear in Google searches and only shows totals. If you need to see names, we add protected access.",
     "faq.q4": "Does it work with tools other than Google Forms?",
     "faq.a4": "The service is built for Google Forms. For another tool, let’s talk: I’ll tell you honestly whether it’s possible.",
 
     "contact.title": "Planning an event?",
-    "contact.lead": "Tell me what it is, the date, and what you’d like to follow. I’ll reply within one working day.",
+    "contact.lead": "Tell me which event it is, the date, and what you’d like to follow. I’ll reply within one working day.",
     "contact.or": "Would you rather talk it through?",
-    "contact.call": "Book a 30-minute call",
+    "contact.call": "Book a free 30-minute call",
     "contact.mail": "By email:",
 
     "form.name": "Your name",
@@ -96,12 +100,12 @@
     "form.missing": "Please fill in your name, a valid email and your event.",
 
     "footer.where": "Sign-up counters and dashboards for your events. Pau, France.",
-    "footer.ai": "AI automation for small businesses",
+    "footer.ai": "Automation and custom tools for small businesses",
     "footer.web": "Websites for tradespeople and associations",
     "footer.seniors": "Tech help for seniors (in French)",
     "footer.legal": "Legal notice and privacy (in French)",
 
-    "meta.title": "IzuTech · Live sign-up counter for your events",
+    "meta.title": "Live sign-up counter for your events · IzuTech",
     "meta.description": "Connect your Google Form to a live sign-up counter and an organisers’ dashboard. €90 per event, set up in 2 working days. Based in Pau, France."
   };
 
