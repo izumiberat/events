@@ -1,5 +1,5 @@
 /* Small screens: one slim header row with a menu button (same as izutech.fr/menu.js,
-   the language button stays in the header row).
+   the language buttons move into the panel).
    The menu opens in a panel under the header.
    The header slides away when scrolling down and comes back when scrolling up.
    Without JavaScript, the menu stays visible as a scrollable row (see styles.css). */
@@ -9,6 +9,7 @@
   if (!header || !nav) return;
   var row = header.querySelector(".header-row");
   var actions = header.querySelector(".header-actions");
+  var langs = header.querySelector(".langs");
   var LABEL = { fr: ["Menu", "Fermer le menu"], en: ["Menu", "Close menu"], ja: ["メニュー", "メニューを閉じる"] };
   function lang() { var l = (document.documentElement.lang || "fr").slice(0, 2); return LABEL[l] ? l : "fr"; }
 
@@ -31,7 +32,7 @@
 
   // Mobile breakpoint: the CSS one, wider in Japanese (longer labels).
   function isMobile() {
-    return window.matchMedia("(max-width: 860px)").matches;
+    return window.matchMedia(document.documentElement.lang === "ja" ? "(max-width: 1080px)" : "(max-width: 980px)").matches;
   }
   function label() {
     var open = btn.getAttribute("aria-expanded") === "true";
@@ -43,9 +44,11 @@
     header.classList.toggle("is-mobile", mobile);
     if (mobile && nav.parentNode !== panel) {
       panel.appendChild(nav);
+      if (langs) panel.appendChild(langs);
     } else if (!mobile && nav.parentNode === panel) {
       close();
       row.insertBefore(nav, actions);
+      if (langs) actions.insertBefore(langs, actions.firstChild);
     }
     label();
   }
