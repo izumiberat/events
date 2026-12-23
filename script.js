@@ -85,6 +85,7 @@
     "contact.lead": "Tell me which event it is, the date, and what you’d like to follow. I’ll reply within one working day.",
     "contact.or": "Would you rather talk it through?",
     "contact.call": "Book a free 30-minute call",
+    "contact.tel": "By phone:",
     "contact.mail": "By email:",
 
     "form.name": "Your name",
