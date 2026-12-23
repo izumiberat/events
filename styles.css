@@ -92,6 +92,12 @@ p { margin: 0; }
   padding: 0.35rem 0.6rem; cursor: pointer; min-width: 2.75rem;
 }
 .lang:hover { border-color: var(--brand); }
+.langs { display: flex; gap: 0.4rem; }
+.lang, .header-actions .btn-small { white-space: nowrap; }
+.has-menu.is-mobile .menu-panel .langs { margin-top: 0.9rem; }
+.has-menu.is-mobile .menu-panel .lang { padding: 0.5rem 0.9rem; }
+html[lang="ja"] .nav a { white-space: nowrap; }
+html[lang="ja"] h1, html[lang="ja"] h2 { line-break: strict; word-break: auto-phrase; overflow-wrap: anywhere; }
 
 @media (max-width: 860px) {
   .nav { display: none; }

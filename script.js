@@ -1,11 +1,11 @@
-/* IzuTech events: language switch (French first, English available) and contact form. */
+/* IzuTech events: language switch (French first, English and Japanese available) and contact form. */
 (function () {
   "use strict";
 
   var EN = {
     "skip": "Skip to content",
     "navLabel": "Main navigation",
-    "langAria": "Passer en français",
+    "langAria": "Choose language",
     "nav.how": "How it works",
     "nav.example": "Example",
     "nav.pricing": "Pricing",
@@ -103,15 +103,112 @@
     "footer.where": "Sign-up counters and dashboards for your events. Pau, France.",
     "footer.ai": "Automation and custom tools for small businesses",
     "footer.web": "Websites for tradespeople and associations",
-    "footer.seniors": "Tech help for seniors (in French)",
-    "footer.legal": "Legal notice and privacy (in French)",
+    "footer.seniors": "Tech help for seniors",
+    "footer.legal": "Legal notice and privacy",
 
     "meta.title": "Live sign-up counter for your events · IzuTech",
     "meta.description": "Connect your Google Form to a live sign-up counter and an organisers’ dashboard. €90 per event, set up in 2 working days. Based in Pau, France."
   };
 
+  var JA = {
+    "skip": "本文へ",
+    "navLabel": "メインメニュー",
+    "langAria": "言語を選ぶ",
+    "nav.how": "仕組み",
+    "nav.example": "実例",
+    "nav.pricing": "料金",
+    "nav.faq": "よくある質問",
+    "nav.cta": "見積を依頼",
+    "hero.kicker": "イベントを開くクラブ、団体、学校、企業の方へ。",
+    "hero.title": "申し込み数が、すぐわかる。",
+    "hero.lead": "Google フォームはそのままお使いいただけます。自動で更新されるカウンターをサイトに取り付けるので、参加者にもイベントの盛り上がりが伝わります。主催チームには専用のダッシュボードをご用意。表計算を開かなくても状況がわかります。",
+    "hero.cta": "無料見積を依頼する",
+    "hero.secondary": "実例を見る",
+    "hero.note": "1イベント90ユーロ。2営業日で設置します。",
+    "counter.aria": "カウンターの例",
+    "counter.tag": "表示例",
+    "counter.event": "シーズン終了パーティー",
+    "counter.unit": "人が申し込み済み",
+    "counter.barAria": "200人中127人、64％",
+    "counter.goal": "目標：200人",
+    "counter.adults": "大人",
+    "counter.children": "子ども",
+    "how.title": "仕組み",
+    "how.s1.t": "Google フォームのリンクを送る",
+    "how.s1.d": "まだフォームがない場合は、一緒に作ります。参加者の申し込み方法はいつもと同じです。",
+    "how.s2.t": "カウンターとダッシュボードをつなぐ",
+    "how.s2.d": "2営業日以内に設置します。カウンターはお客様のサイトに表示します。サイトがない場合は、専用のページをご用意します。",
+    "how.s3.t": "共有して、見守る",
+    "how.s3.d": "新しい申し込みがあるたびに数字が更新されます。パソコンでもスマートフォンでも見られます。",
+    "what.title": "ご提供するもの",
+    "what.w1.t": "公開カウンター",
+    "what.w1.d": "お客様のサイトに申し込み人数を表示します。ご希望があれば、目標までの進み具合も表示できます。",
+    "what.w2.t": "主催者用ダッシュボード",
+    "what.w2.d": "大人と子ども、年齢層、チーム、食事など、フォームの質問に応じた項目別の合計がわかります。チームだけに共有するリンクから開き、Google 検索には表示されません。",
+    "what.w3.t": "データはお客様の手元に",
+    "what.w3.d": "回答はお客様のアカウントの Google フォームに残ります。カウンターとダッシュボードに表示されるのは合計だけで、名前は表示されません。",
+    "example.title": "実例：カルラ＝ベルのハロウィン",
+    "example.p1": "バスケットボールクラブ「コック・カルラネ」は、村のハロウィンパーティーで、ご家族の申し込みを Google フォームで受け付けました。",
+    "example.p2": "クラブのサイトでは、カウンターが申し込み人数を大人と子どもに分けてリアルタイムで表示しました。主催者には専用のダッシュボードがあり、家族の数と年齢層ごとの子どもの数を見ながら、お菓子、催し、見守りの人数を準備できました。",
+    "example.note": "クラブのサイト（フランス語）：<a href=\"https://coqcarlanais.fr/\" target=\"_blank\" rel=\"noopener\">coqcarlanais.fr</a>",
+    "pricing.title": "料金",
+    "pricing.lead": "固定価格で、月額契約はありません。フォームと回答はお客様のものです。",
+    "pricing.p1.t": "1イベント",
+    "pricing.p1.i1": "リアルタイムの申し込みカウンター（ご希望により目標表示つき）",
+    "pricing.p1.i2": "主催者用ダッシュボード",
+    "pricing.p1.i3": "お使いの Google フォームとの接続、または一緒にフォームを作成",
+    "pricing.p1.i4": "2営業日以内に設置",
+    "pricing.p1.i5": "イベント終了までサポート",
+    "pricing.p1.unit": "1イベントあたり",
+    "pricing.p2.t": "シーズン",
+    "pricing.p2.d": "年に何度もイベントを開くクラブや団体向け。6回開く場合、1回あたり約48ユーロになります。",
+    "pricing.p2.i1": "12か月で6イベントまで",
+    "pricing.p2.i2": "クラブや団体のカラーに合わせたカウンター",
+    "pricing.p2.i3": "シーズンを通してサポート",
+    "pricing.p2.unit": "12か月",
+    "pricing.vat": "表示価格は付加価値税（TVA）非課税です（フランス一般税法典 第293条B）。",
+    "pricing.foot": "イベントを紹介するサイトが必要ですか？<a href=\"https://web.izutech.fr/\">ウェブサイト制作</a>もご覧ください。",
+    "faq.title": "よくある質問",
+    "faq.q0": "Google フォームには回答の概要があります。何が違うのですか？",
+    "faq.a0": "あの概要はご自身で見るには便利ですが、サイトに表示するためのものではありません。カウンターは誰にでもわかるひとつの数字を見せ、ダッシュボードは準備に必要な合計をチームのためにまとめます。Google の概要で足りる場合は、そのままお使いください。無料です。",
+    "faq.q5": "子どもの情報はどう扱えばよいですか？",
+    "faq.a5": "本当に必要なことだけを聞いてください。生年月日がなくても、年齢層だけで十分なことがよくあります。回答はお客様の Google アカウントに残り、その責任者はお客様です。公開前に、一緒にフォームを見直すこともできます。",
+    "faq.q1": "フォームを変える必要はありますか？",
+    "faq.a1": "いいえ。Google フォームはそのままお使いいただけます。参加者から見て変わるところはありません。",
+    "faq.q2": "サイトがない場合は？",
+    "faq.a2": "カウンターと申し込みリンクを載せたシンプルなページをご用意します。SNSやメッセージで共有できます。",
+    "faq.q3": "ダッシュボードは誰が見られますか？",
+    "faq.a3": "リンクを知っている人なら誰でも見られるので、チームだけに共有してください。Google 検索には表示されず、合計だけが表示されます。名前を見る必要がある場合は、アクセス制限を追加します。",
+    "faq.q4": "Google フォーム以外のツールでも使えますか？",
+    "faq.a4": "このサービスは Google フォーム用に作られています。ほかのツールについては、まずご相談ください。できるかどうかを正直にお伝えします。",
+    "contact.title": "イベントを準備中ですか？",
+    "contact.lead": "どんなイベントか、日にち、知りたい数字を教えてください。1営業日以内にお返事します。",
+    "contact.or": "話して相談したい方は",
+    "contact.call": "30分の無料相談を予約する",
+    "contact.tel": "電話：",
+    "contact.mail": "メール：",
+    "form.name": "お名前",
+    "form.email": "メールアドレス",
+    "form.org": "クラブ・団体・会社名",
+    "form.optional": "（任意）",
+    "form.message": "イベントの内容",
+    "form.messagePh": "例：6月14日のバスケットボール大会、参加者は約150人。チームごとの申し込み数を知りたい。",
+    "form.submit": "送信する",
+    "form.sending": "送信中…",
+    "form.ok": "ありがとうございます。お問い合わせを受け付けました。1営業日以内にお返事します。",
+    "form.err": "送信できませんでした。contact@izutech.fr に直接ご連絡ください。",
+    "form.missing": "お名前、正しいメールアドレス、イベントの内容をご記入ください。",
+    "footer.where": "イベント用の申し込みカウンターとダッシュボード。フランス・ポー。",
+    "footer.ai": "中小企業のための自動化とオーダーメイドツール",
+    "footer.web": "職人・団体のためのウェブサイト",
+    "footer.seniors": "高齢者向けパソコン・スマホサポート",
+    "footer.legal": "法的情報とプライバシー",
+    "meta.title": "イベントの申し込み数をリアルタイムで表示 · IzuTech",
+    "meta.description": "Google フォームを、リアルタイムの申し込みカウンターと主催者用ダッシュボードにつなぎます。1イベント90ユーロ、2営業日で設置。フランス・ポー。"
+  };
+
   var FR_EXTRA = {
-    "langAria": "Switch to English",
+    "langAria": "Choisir la langue",
     "navLabel": "Navigation principale",
     "form.sending": "Envoi en cours…",
     "form.ok": "Merci. Votre demande est bien partie. Je vous réponds sous 24 h ouvrées.",
@@ -149,14 +246,35 @@
     Object.keys(FR_EXTRA).forEach(function (k) { FR[k] = FR_EXTRA[k]; });
   }
 
+  var LANGS = ["fr", "en", "ja"];
+  function dictFor(lang) { return lang === "en" ? EN : lang === "ja" ? JA : FR; }
+
+  // Links to the other sites (and to the legal page) open in the language being read.
+  var SITES = {
+    "izutech.fr": { fr: "/?lang=fr", en: "/?lang=en", ja: "/?lang=ja" },
+    "web.izutech.fr": { fr: "/?lang=fr", en: "/?lang=en", ja: "/?lang=ja" },
+    "events.izutech.fr": { fr: "/?lang=fr", en: "/?lang=en", ja: "/?lang=ja" },
+    "interpretation.izutech.fr": { fr: "/?lang=fr", en: "/?lang=en", ja: "/?lang=ja" },
+    "play.izutech.fr": { fr: "/?lang=fr", en: "/?lang=en", ja: "/?lang=ja" },
+    "seniors.izutech.fr": { fr: "/", en: "/en/", ja: "/ja/" },
+    "travels.izutech.fr": { fr: "/fr/", en: "/", ja: "/ja/" },
+    "inspirations.izutech.fr": { fr: "/", en: "/en.html", ja: "/ja.html" }
+  };
+  function localizeLinks(lang) {
+    document.querySelectorAll('a[href^="https://"]').forEach(function (a) {
+      var site = SITES[a.hostname];
+      if (site) a.href = "https://" + a.hostname + site[lang];
+    });
+  }
+
   function t(key) {
-    var dict = current === "en" ? EN : FR;
+    var dict = dictFor(current);
     return dict[key] != null ? dict[key] : (FR[key] || "");
   }
 
   function apply(lang) {
-    current = lang === "en" ? "en" : "fr";
-    var dict = current === "en" ? EN : FR;
+    current = LANGS.indexOf(lang) > -1 ? lang : "fr";
+    var dict = dictFor(current);
     document.documentElement.lang = current;
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       var v = dict[el.getAttribute("data-i18n")];
@@ -177,20 +295,23 @@
     if (dict["meta.title"]) document.title = dict["meta.title"];
     var md = document.querySelector('meta[name="description"]');
     if (md && dict["meta.description"]) md.setAttribute("content", dict["meta.description"]);
-    var btn = document.getElementById("lang-toggle");
-    if (btn) btn.textContent = current === "en" ? "FR" : "EN";
+    document.querySelectorAll("[data-lang]").forEach(function (b) {
+      b.hidden = b.getAttribute("data-lang") === current;
+    });
+    localizeLinks(current);
   }
 
-  // French unless the visitor asked for English, or their device is set to a language other than French.
+  // French unless the visitor asked for another language; otherwise Japanese for Japanese devices, English for other non-French devices.
   function initialLanguage() {
     var param = null;
     try { param = new URLSearchParams(window.location.search).get("lang"); } catch (e) {}
-    if (param === "en" || param === "fr") return param;
+    if (LANGS.indexOf(param) > -1) { store(false, param); return param; }
     var saved = store(true);
-    if (saved === "en" || saved === "fr") return saved;
+    if (LANGS.indexOf(saved) > -1) return saved;
     var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || "fr"];
     var primary = String(langs[0] || "fr").toLowerCase();
-    return primary.indexOf("fr") === 0 ? "fr" : "en";
+    if (primary.indexOf("fr") === 0) return "fr";
+    return primary.indexOf("ja") === 0 ? "ja" : "en";
   }
 
   function setupForm() {
@@ -232,11 +353,12 @@
   function init() {
     captureFrench();
     apply(initialLanguage());
-    var btn = document.getElementById("lang-toggle");
-    if (btn) btn.addEventListener("click", function () {
-      var next = current === "en" ? "fr" : "en";
-      apply(next);
-      store(false, next);
+    document.querySelectorAll("[data-lang]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var next = b.getAttribute("data-lang");
+        apply(next);
+        store(false, next);
+      });
     });
     setupForm();
   }

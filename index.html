@@ -10,6 +10,7 @@
 <link rel="canonical" href="https://events.izutech.fr/">
 <link rel="alternate" hreflang="fr" href="https://events.izutech.fr/">
 <link rel="alternate" hreflang="en" href="https://events.izutech.fr/?lang=en">
+<link rel="alternate" hreflang="ja" href="https://events.izutech.fr/?lang=ja">
 <link rel="alternate" hreflang="x-default" href="https://events.izutech.fr/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="IzuTech">
@@ -29,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -64,7 +65,7 @@
       <a href="#faq" data-i18n="nav.faq">Questions</a>
     </nav>
     <div class="header-actions">
-      <button type="button" class="lang" id="lang-toggle" aria-label="Switch to English" data-i18n-aria="langAria">EN</button>
+      <span class="langs" role="group" aria-label="Choisir la langue" data-i18n-aria="langAria"><button type="button" class="lang" data-lang="fr" lang="fr" hidden>FR</button><button type="button" class="lang" data-lang="en" lang="en">EN</button><button type="button" class="lang" data-lang="ja" lang="ja">日本語</button></span>
       <a class="btn btn-small" href="#contact" data-i18n="nav.cta">Demander un devis</a>
     </div>
   </div>
@@ -238,7 +239,7 @@
   </div>
 </footer>
 
-<script src="script.js?v=4" defer></script>
-<script src="menu.js" defer></script>
+<script src="script.js?v=5" defer></script>
+<script src="menu.js?v=2" defer></script>
 </body>
 </html>
